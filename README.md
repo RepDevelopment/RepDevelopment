@@ -54,6 +54,12 @@ a plane drops a crate every 15-20 min, u can also call it with a radio<br>
 3 floor elevator, u ride it with friends without shaking or getting left behind<br>
 <code>networking</code> <code>interpolation</code> <code>server-validation</code> 
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/RepDevelopment/react-ui"><img src="media/cards/react-ui.webp" width="100%"></a>
+<br><b><a href="https://github.com/RepDevelopment/react-ui">react-ui</a></b><br>
+search bar and a toggle u can click or drag, made in React Luau<br>
+<code>react-luau</code> <code>spring-animation</code> <code>ui-components</code> 
+</td>
 </tr>
 </table>
 
