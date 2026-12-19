@@ -41,8 +41,8 @@ frag, flash, smoke and molotov, the fire keeps burning on the floor<br>
 <code>projectile-simulation</code> <code>raycasting</code> <code>vfx</code> 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/RepDevelopment/airdrop"><img src="media/cards/airdrop.webp" width="100%"></a>
-<br><b><a href="https://github.com/RepDevelopment/airdrop">airdrop</a></b><br>
+<a href="https://github.com/RepDevelopment/radio-airdrop"><img src="media/cards/airdrop.webp" width="100%"></a>
+<br><b><a href="https://github.com/RepDevelopment/radio-airdrop">radio-airdrop</a></b><br>
 a plane drops a crate every 15-20 min, u can also call it with a radio<br>
 <code>timeline</code> <code>tweening</code> <code>vfx</code> 
 </td>
